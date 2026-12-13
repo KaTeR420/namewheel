@@ -313,7 +313,7 @@
   function renderHistory() {
     var ol = $("history"); ol.textContent = "";
     if (!history.length) {
-      var li = document.createElement("li"); li.className = "empty"; li.textContent = "Winners will collect here.";
+      var li = document.createElement("li"); li.className = "empty"; li.textContent = "";
       ol.appendChild(li); return;
     }
     history.forEach(function (e) {
