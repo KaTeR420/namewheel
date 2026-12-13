@@ -3,9 +3,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="claude:search" content="A spin-the-wheel randomizer holding the 200 most common boys' names of the 1940s and the 200 of the 1970s from Social Security Administration data. Press Spin and the wheel lands on a name, tagged with its decade, rank and birth count. Filter by decade, narrow to the top names, and remove winners between spins. Also called a name picker or baby name generator.">
 <style>
-  /* Layout: wheel on the left, readout and controls on the right; stacks on phones.
-     Palette: black, white, gray, dark blue (1940s), dark red (1970s), green for Save only.
-     Type: Arial regular and bold only. Corners square. */
+
   :root {
     --bg: #ffffff;
     --surface: #ffffff;
@@ -117,8 +115,7 @@
 
 <main class="page">
   <header>
-    <p class="eyebrow">Boys' names · top 200 of the 1940s and the 1970s</p>
-    <h1>Baby name wheel</h1>
+    <h1>Name Wheel</h1>
   </header>
 
   <section class="stage">
@@ -176,7 +173,7 @@
 
       <div>
         <div class="histhead">
-          <span class="label" style="margin:0">Recent winners</span>
+          <span class="label" style="margin:0">Recent</span>
           <button class="link" id="reset" type="button">Reset wheel</button>
         </div>
         <ol id="history" style="margin-top:8px"></ol>
@@ -185,8 +182,7 @@
   </section>
 
   <footer>
-    Source: Social Security Administration, popular baby names by decade (<a href="https://www.ssa.gov/oact/babynames/decades/names1940s.html">1940s</a>, <a href="https://www.ssa.gov/oact/babynames/decades/names1970s.html">1970s</a>), card application data as of March 2026. A name in both lists, such as James or Michael, has one slice per decade. With every name on the wheel the slices are too thin to label, so the name under the pointer shows above while it turns. Narrow the list to the top 30 or fewer per decade to read names on the wheel itself.
-  </footer>
+    Source: Social Security Administration, (<a href="https://www.ssa.gov/oact/babynames/decades/names1940s.html">1940s</a>, <a href="https://www.ssa.gov/oact/babynames/decades/names1970s.html">1970s</a>). 
   <div class="sr" id="sr" role="status" aria-live="polite"></div>
 </main>
 
